@@ -1,0 +1,119 @@
+/**
+ * Admin Styles for EHL Lottery Plugin
+ */
+
+/* Settings page wrapper */
+.wrap h1 {
+    margin-bottom: 20px;
+}
+
+/* Form styling */
+form table.form-table {
+    margin-top: 20px;
+}
+
+form table.form-table th {
+    padding: 20px 10px 20px 0;
+    font-weight: 600;
+}
+
+form table.form-table td {
+    padding: 15px 10px;
+}
+
+/* Input fields */
+form table.form-table input[type="text"],
+form table.form-table input[type="url"] {
+    padding: 8px 12px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+form table.form-table input[type="text"]:focus,
+form table.form-table input[type="url"]:focus {
+    border-color: #2271b1;
+    box-shadow: 0 0 0 1px #2271b1;
+}
+
+/* Checkbox styling */
+form table.form-table input[type="checkbox"] {
+    margin-right: 8px;
+    margin-top: 0;
+}
+
+form table.form-table label {
+    display: inline-flex;
+    align-items: center;
+    font-weight: normal;
+}
+
+/* Description text */
+.description {
+    display: block;
+    margin-top: 8px;
+    color: #646970;
+    font-style: italic;
+}
+
+/* Section headers */
+h2.title {
+    margin-top: 30px;
+    margin-bottom: 10px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+/* Settings sections */
+.form-table+h2.title {
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #dcdcde;
+}
+
+/* Submit button */
+.submit {
+    padding-top: 10px;
+}
+
+.submit .button-primary {
+    padding: 8px 20px;
+    height: auto;
+    font-size: 14px;
+}
+
+/* Success message */
+.notice.updated {
+    margin: 20px 0;
+    padding: 12px;
+}
+
+/* Required field indicator */
+form table.form-table th label::after {
+    content: "";
+}
+
+form table.form-table input[required]+.description::before {
+    content: "* ";
+    color: #d63638;
+    font-weight: bold;
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 782px) {
+
+    form table.form-table input[type="text"],
+    form table.form-table input[type="url"] {
+        width: 100%;
+    }
+
+    form table.form-table th,
+    form table.form-table td {
+        display: block;
+        width: 100%;
+        padding: 10px 0;
+    }
+
+    form table.form-table th {
+        padding-bottom: 5px;
+    }
+}
